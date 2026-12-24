@@ -4,7 +4,7 @@ Agriculture Robotics MCP — MEOK AI Labs. Farm automation governance, crop safe
 
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 from datetime import datetime, timezone
